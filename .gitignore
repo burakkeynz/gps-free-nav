@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Proje verisi ve ağır dosyalar (repoya girmeyecek)
+data/*.ulg
+data/**/*.ulg
+checkpoints/*.pt
+results/*.csv
+results/*.npz
+results/eda/*.png
+results/eda/*.mp4
+
+# Config (gerçek yollar gizli kalsın, örnek şablon kalsın)
+configs/paths.yaml
+
+# OS
+.DS_Store
+

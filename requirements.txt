@@ -1,0 +1,18 @@
+# --- Ana bağımlılıklar ---
+torch==2.4.1
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+
+# --- Proje-özel ---
+pyproj==3.6.1
+ahrs==0.3.1
+pyulog==1.2.1
+numba==0.60.0
+
+# --- Görselleştirme ---
+matplotlib==3.9.0
+
+# --- Jupyter/VSCode kernel desteği ---
+ipykernel==6.29.5
+jupyter==1.0.0
