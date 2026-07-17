@@ -1,0 +1,25 @@
+# paths.example.yaml — Yol ayarlari sablonu
+# Proje: Hava Araclarinda GPS Kullanmadan Konum Tahmini
+#
+# Bu dosyayi "paths.yaml" olarak kopyalayip kendi makinendeki gercek yollari
+# yaziyorum. Boylece Colab'a ozel mutlak yollar (/content/drive/MyDrive/...)
+# kod icine gomulmuyor, VSCode'da ya da baska bir makinede de calisabiliyor.
+#
+# Kullanim:
+#   cp configs/paths.example.yaml configs/paths.yaml
+#   # sonra paths.yaml icindeki degerleri kendi ortamima gore duzenliyorum
+
+# Ham .ulg dosyalarinin bulundugu klasor (bkz. data/README.md - indirme talimati)
+data_dir: "./data"
+
+# Egitilmis model checkpoint'lerinin bulundugu klasor
+checkpoint_dir: "./checkpoints"
+
+# splits.json, norm_stats.json, faz5_*.csv gibi sonuc dosyalarinin klasoru
+results_dir: "./results"
+
+# Gorsellestirme (grafik, mp4) ciktilarinin klasoru
+eda_dir: "./results/eda"
+
+# Kullanmak istedigim nihai model checkpoint'inin dosya adi
+checkpoint_filename: "gru_v2_clean_best.pt"
